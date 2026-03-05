@@ -1,0 +1,217 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$metadata": {
+    "tokenFormat": "DTCG",
+    "tokenFormatVersion": "2025.10",
+    "generator": "dtcg-tokens-figma-plugin",
+    "generatedAt": "2026-03-04T00:50:43.936Z"
+  },
+  "lui": {
+    "typography": {
+      "scale": {
+        "display": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "light",
+            "fontSize": {
+              "value": 47.77,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "none",
+            "textDecoration": "none"
+          }
+        },
+        "title": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "bold",
+            "fontSize": {
+              "value": 39.81,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "none",
+            "textDecoration": "none"
+          }
+        },
+        "headline": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "semi-bold",
+            "fontSize": {
+              "value": 33.17,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "none",
+            "textDecoration": "none"
+          }
+        },
+        "subtitle": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "regular",
+            "fontSize": {
+              "value": 27.64,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "none",
+            "textDecoration": "none"
+          }
+        },
+        "block-title": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "medium",
+            "fontSize": {
+              "value": 23.04,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "none",
+            "textDecoration": "none"
+          }
+        },
+        "subheadline": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "regular",
+            "fontSize": {
+              "value": 19.2,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "none",
+            "textDecoration": "none"
+          }
+        },
+        "overtitle": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Inter",
+            "fontWeight": "semi-bold",
+            "fontSize": {
+              "value": 13.33,
+              "unit": "px"
+            },
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0.2666,
+              "unit": "px"
+            },
+            "paragraphSpacing": "0px",
+            "paragraphIndent": "0px",
+            "textCase": "uppercase",
+            "textDecoration": "none"
+          }
+        },
+        "body": {
+          "lg": {
+            "$type": "typography",
+            "$value": {
+              "fontFamily": "Inter",
+              "fontWeight": "regular",
+              "fontSize": {
+                "value": 16,
+                "unit": "px"
+              },
+              "lineHeight": 1.5,
+              "letterSpacing": {
+                "value": 0,
+                "unit": "px"
+              },
+              "paragraphSpacing": "0px",
+              "paragraphIndent": "0px",
+              "textCase": "none",
+              "textDecoration": "none"
+            }
+          },
+          "md": {
+            "$type": "typography",
+            "$value": {
+              "fontFamily": "Inter",
+              "fontWeight": "regular",
+              "fontSize": {
+                "value": 13.33,
+                "unit": "px"
+              },
+              "lineHeight": 1.5,
+              "letterSpacing": {
+                "value": 0,
+                "unit": "px"
+              },
+              "paragraphSpacing": "0px",
+              "paragraphIndent": "0px",
+              "textCase": "none",
+              "textDecoration": "none"
+            }
+          },
+          "sm": {
+            "$type": "typography",
+            "$value": {
+              "fontFamily": "Inter",
+              "fontWeight": "regular",
+              "fontSize": {
+                "value": 11.11,
+                "unit": "px"
+              },
+              "lineHeight": 1.5,
+              "letterSpacing": {
+                "value": 0,
+                "unit": "px"
+              },
+              "paragraphSpacing": "0px",
+              "paragraphIndent": "0px",
+              "textCase": "none",
+              "textDecoration": "none"
+            }
+          }
+        }
+      }
+    }
+  }
+}
