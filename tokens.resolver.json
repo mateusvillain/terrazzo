@@ -1,0 +1,24 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "name": "LUI Design Tokens Resolver",
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/foundation"
+    }
+  ],
+  "sets": {
+    "foundation": {
+      "sources": [
+        { "$ref": "./tokens/global.tokens.json" },
+        { "$ref": "./tokens/color.tokens.json" },
+        { "$ref": "./tokens/data-brand.tokens.json" },
+        { "$ref": "./tokens/data-theme.tokens.json" },
+        { "$ref": "./tokens/typography.tokens.json" },
+        { "$ref": "./tokens/effects.tokens.json" },
+        { "$ref": "./tokens/grid.tokens.json" },
+        { "$ref": "./tokens/breakpoint.tokens.json" }
+      ]
+    }
+  },
+  "version": "2025.10"
+}
