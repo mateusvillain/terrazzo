@@ -1,0 +1,37 @@
+{
+  "name": "terrazzo",
+  "version": "1.0.0",
+  "description": "Design tokens em DTCG com pipeline Terrazzo para gerar variaveis CSS com suporte a temas e marcas.",
+  "scripts": {
+    "build": "tz build",
+    "build:watch": "tz build --watch",
+    "check": "tz check",
+    "lint": "tz lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mateusvillain/terrazzo.git"
+  },
+  "keywords": [
+    "design-tokens",
+    "dtcg",
+    "terrazzo",
+    "css-variables",
+    "figma"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Mateus Villain",
+    "email": "mateus@mateusvillain.com",
+    "url": "https://mateusvillain.com"
+  },
+  "bugs": {
+    "url": "https://github.com/mateusvillain/terrazzo/issues"
+  },
+  "homepage": "https://github.com/mateusvillain/terrazzo#readme",
+  "devDependencies": {
+    "@terrazzo/cli": "^2.0.0-alpha.7",
+    "@terrazzo/plugin-css": "^2.0.0-alpha.7",
+    "eslint": "^10.0.0"
+  }
+}
