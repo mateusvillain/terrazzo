@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./dist/index.css">
+
+  <style>
+    body {
+      background-color: var(--lui-color-neutral-background-surface);
+      color: var(--lui-color-neutral-text-body);
+    }
+
+    .lui-button {
+      width: 100px;
+      height: 100px;
+      border-radius: 10px;
+    }
+
+    .lui-button--primary {
+      background-color: var(--lui-color-primary-background-container);
+    }
+  </style>
+</head>
+
+<body>
+  <div style="margin-bottom: 20px; font-family: sans-serif;">
+    <label>
+      Brand:
+      <select id="brand-select">
+        <option value="lets-ui">lets-ui</option>
+        <option value="brand-b" selected>brand-b</option>
+      </select>
+    </label>
+    <label style="margin-left: 10px;">
+      Theme:
+      <select id="theme-select">
+        <option value="light">light</option>
+        <option value="dark" selected>dark</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="lui-button lui-button--primary"></div>
+
+  <script>
+    const brandSelect = document.getElementById('brand-select');
+    const themeSelect = document.getElementById('theme-select');
+
+    brandSelect.addEventListener('change', (e) => {
+      document.body.setAttribute('data-brand', e.target.value);
+    });
+
+    themeSelect.addEventListener('change', (e) => {
+      document.body.setAttribute('data-theme', e.target.value);
+    });
+  </script>
+</body>
+
+</html>
